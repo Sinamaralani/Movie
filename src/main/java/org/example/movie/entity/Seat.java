@@ -5,7 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import org.example.moviereservation.enums.SeatStatus;
+import org.example.movie.enums.SeatStatus;
 
 @AllArgsConstructor
 @NoArgsConstructor
